@@ -1,5 +1,20 @@
 # Changelog
 
+## v2.1 — Port to game v0.703.0, new distribution (2026-12-31)
+
+The whole fork, rebuilt on the author's **v0.703.0**. All 16 replaced scripts were re-merged against the new version and verified live (the B2 test install). The vanilla combat stays untouched, exactly as in v2.0. What changes is how you get it:
+
+### Distribution — completely new
+- **One small ZIP (~742 KB), one route.** `CW-Striker-CorePatch-v0.703.0.zip` is a CorePatch package for Demon's **Integrated Mod Manager v2.1 "OpenCreator"**: drop it in `Mods/CorePatchPackages`, tick it (with the trust box), Build, and launch with `CorePatches-v703/Launch Core Patches.cmd`. No approval or registration step. The 19 **PadIcons** ship inside the package as declared assets and install automatically next to the edition's .exe.
+- **Saves:** the Manager edition runs on a **separate save profile** (your official saves can be copied over by hand, one way only — see the release notes).
+- The v2.0 downloads (Full in 3 × 7z parts, Lite) remain on the v2.0 release for game v0.702.0; they do not work on 0.703.
+
+### Fix
+- **Modes wheel:** the wheel (hold D-Pad ↑) now lists **every mode available to the current character** — the old list was silently capped and could hide modes you owned. The contents now change per character, matching exactly what that character can use. Turn off, Mental world and the Susanoo stage cycler are still there.
+
+### Carried over from v2.0 (unchanged content)
+The full Striker pad scheme (3 wheels of 10, wire kunai, Storm substitution, guard dodge, dialogue gate, eyes radial, agility pass), canon puppets with the Kuchiyose selector card, the Sandaime Kazekage, casting shadow clones, the jinchūriki selector, family choice and character presets in the creator, Relations filters, organization invitations, Village Fronts and the Akatsuki War saga. All added menus and texts are in English by default.
+
 ## v2.0 — Port to game v0.702.0 (2026-12-31)
 
 The whole fork, rebuilt on the author's new version. The vanilla 0.702 combat (combo timing, Balance) is untouched — CW-Striker replaces the controller layer and adds content. Saves from 0.635 load unchanged. All added menus and texts are in English by default.
