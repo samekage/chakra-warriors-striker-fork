@@ -1,5 +1,42 @@
 # Changelog
 
+> 🌐 **English** · [Español](CHANGELOG.es.md)
+
+## v2.2 — Port to game v0.707.0, the systems build (2027-01-01)
+
+The whole fork, rebuilt on the author's **v0.707.0**, plus a second layer of systems that did not exist in v2.1. Distribution is unchanged in shape: one small ZIP (~1.1 MB, 26 scripts) for Demon's Integrated Mod Manager (extended build for 0.707), dropped in `Mods/CorePatchPackages`, built from Settings → Mods → Core Script Patches, launched from `CorePatches-v707`. Everything from v2.1 is carried over (Striker pad scheme, canon puppets, casting clones of the old line, creator, Relations, Fronts, the Akatsuki War saga).
+
+### New systems
+
+- **Enemy AI, three layers.** **A — rank profiles**: reaction time and skill floor scale by rank tier, genin to Kage; Akatsuki members sit high, their leader and his Paths at the top. **B — in-fight adaptation**: mid/high-tier enemies adjust to what you repeat inside a fight (no memory between fights). **C — rival memory & fleeing**: named world NPCs remember you; outmatched enemies may flee at 30% / 20% / 10% health by tier and survivors return slightly sharper. Boss-type and story-locked fighters never flee.
+- **The Bunshin system.** Clone techniques leave the jutsu list and become a system of their own, with its own mastery — **Bunshinjutsu** (0–300, combat-only growth: +0.05 per clone created, +0.05 per clone lost). One clone type equipped on the Bunshin card; cast with Z / D-Pad → and a count radial. Kage Bunshin: up to 10 on a 45% budget. Taijū: up to 30 on an 88% budget (a full cast at mastery 300 costs 88% of your maximum chakra). Casting requires Bunshinjutsu only, never Ninjutsu.
+- **Bunshin cost model.** Pay only on creation — no per-second drain. While clones live, their share of your **maximum chakra is frozen** and **chakra does not regenerate**; each clone that dies returns its share and unfreezes that much of the maximum. **Recasting only dispels** the active set (chakra returned); new clones only when none are alive. **No clone timers** inside the system — clones last until killed or dismissed.
+- **Training clones join the Bunshin system** as their own family (equippable, scalable, real combat XP) — and training **ends at 30% player health**: every Training clone vanishes there.
+- **Dual Clan.** Born of two clans of your village: a one-time, fixed random 50% of each clan's techniques **and** passives (kekkei-genkai natures roll as units). Dōjutsu stay out of the roll — two dōjutsu clans give one eye of each; one gives both eyes or one eye at 50/50. Children inherit a single clan at random.
+- **Ironman, the choice.** On top of vanilla 0.707's own Ironman toggle: an Ironman death **with an heir** opens a popup — live on as your heir, or die for real (the slot is deleted). No heir, no popup; losing to your master never triggers it.
+- **"Special" selector (Life mode).** Three combinable pre-roll options: **Jinchūriki** (a sealed beast guaranteed), **Rinnegan** (the exact Nagato package — Amegakure orphan, the founder's parameters) and **Hybrid Clan** (dual-clan status; pair drawn 80% same village / 20% cross-village; with Rinnegan, the Rinnegan wins the eyes).
+- **The Akatsuki leader's Six Paths.** The NPC leader claims corpses — a dead extraction host, elite bounties (rank ≥ 3) — one body per event, in path order, up to six. Bodies keep the fallen ninja's world identity, are embodied with the vanilla path kit, the leader's reflected Rinnegan and tier-4 AI, live in the cave, and stand with him in the statue defence and the leader duel. Destroyed frees the slot; fallen means 120 s down.
+- **Debug console & CW Debug tab** (opt-in, behind a `cw_debug.flag` file next to the .exe): a command console on **`** / **F9** on any screen that **truly freezes the world**, plus a Settings tab with the same console and per-system state. Spawns, time, world events, missions, ranks, tailed beasts, and a generic `cw get/set/keys` layer over the game's state — with one test hook per CW system (AI tier, Bunshinjutsu mastery, dual apply/reroll/clear, the Ironman popup without dying, leader's paths claim/list/destroy…).
+- **Soft aim assist (player only).** With a locked target, taijutsu turns your facing — and your step — toward it during the strike (capped ≈ 240°/s; fast sidesteps and dodges still beat it), and thrown tools curve slightly toward it inside a 25° cone (the target's dodge still cuts the guidance). No target, pure vanilla. Enemies gain nothing.
+
+### Controls
+
+- **Modes wheel, rebuilt as a two-ring radial.** One menu, **no pages**: inner ring = mode families, outer ring = the pointed family's modes. On gamepad (hold D-Pad ↑) **LT / RT jump between rings** and the stick picks by angle; on keyboard, **hold B** opens the same wheel and the ring follows the mouse's distance from the centre (a tap of B keeps the vanilla mode/grade tap). Turn off, Mental world and the Susanoo cycler remain in the wheel.
+- **Keyboard Bunshin wheel**: hold **Z**, pick type and count with the mouse — the twin of the D-Pad → radial.
+- **Build-mirror wheels confirmed as the rule**: wheel 1 = build 1, 2 = 2, 3 = 3 — the wheels are the builds, with no separate wheel list.
+- D-Pad → alone is Bunshin only; pill on View + →, salve on View + ← (the earlier D-Pad layering mix-up is reverted).
+
+### Fixes found in live testing (0.707)
+
+- **Console freeze**: the HUD's anti-stuck watchdog was force-resuming the game under the debug console; the console is now registered as a legitimate UI layer and the freeze holds.
+- **Real clone counts**: Kage Bunshin and Taijū were silently spawning the vanilla 2 / 16 while the animation showed the system's numbers — the radial's number now reaches the real spawner and the animation matches the spawn.
+- **Cost model enforced**: the first 0.707 build undercharged Taijū and let chakra regenerate under live clones (part of the crowd-spawned clones escaped the system's registry); the registry now covers every spawn route.
+- Clone mastery renamed to **Bunshinjutsu** across the UI; the Bunshin card's row now reads "Equipped Bunshin".
+
+### Known issue (tolerated)
+
+- A ~1-second ghost-clone flicker can appear during a Taijū cast (the vanilla crowd animation starts on its default count before the system's number lands). Cosmetic only; left as is by decision.
+
 ## v2.1 — Port to game v0.703.0, new distribution (2026-12-31)
 
 The whole fork, rebuilt on the author's **v0.703.0**. All 16 replaced scripts were re-merged against the new version and verified live (the B2 test install). The vanilla combat stays untouched, exactly as in v2.0. What changes is how you get it:
