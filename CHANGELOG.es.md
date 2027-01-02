@@ -32,10 +32,8 @@ El fork entero, reconstruido sobre la **v0.707.0** del autor, más una segunda c
 - **Conteos reales de clones**: Kage Bunshin y Taijū invocaban en silencio los 2 / 16 vanilla mientras la animación mostraba los números del sistema — el número del radial ahora llega al invocador real y la animación coincide con el spawn.
 - **Modelo de coste aplicado**: la primera build de la 0.707 cobraba de menos el Taijū y dejaba regenerar chakra con clones vivos (parte de los clones de la vía multitud escapaba del registro del sistema); el registro ahora cubre todas las rutas de spawn.
 - La maestría de clones se renombró a **Bunshinjutsu** en toda la interfaz; la fila de la tarjeta Bunshin ahora dice «Equipped Bunshin».
-
-### Problema conocido (tolerado)
-
-- Un parpadeo de clones fantasma de ~1 segundo puede aparecer durante un lanzamiento de Taijū (la animación vanilla de multitud arranca con su conteo por defecto antes de que llegue el número del sistema). Solo cosmético; se queda así por decisión.
+- **Clones fantasma**: la multitud fantasma de ~1 segundo al lanzar Taijū (la multitud decorativa vanilla) ya no aparece en los lanzamientos del sistema.
+- **Gatillos en la rueda de modos**: LT/RT ejecutaban sus acciones normales (salto / guardia) al cambiar de anillo con la rueda abierta — con la rueda abierta, los gatillos ahora solo cambian de anillo.
 
 ## v2.1 — Port a la v0.703.0 del juego, distribución nueva (2026-12-31)
 

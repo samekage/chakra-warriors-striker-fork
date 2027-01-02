@@ -32,10 +32,8 @@ The whole fork, rebuilt on the author's **v0.707.0**, plus a second layer of sys
 - **Real clone counts**: Kage Bunshin and Taijū were silently spawning the vanilla 2 / 16 while the animation showed the system's numbers — the radial's number now reaches the real spawner and the animation matches the spawn.
 - **Cost model enforced**: the first 0.707 build undercharged Taijū and let chakra regenerate under live clones (part of the crowd-spawned clones escaped the system's registry); the registry now covers every spawn route.
 - Clone mastery renamed to **Bunshinjutsu** across the UI; the Bunshin card's row now reads "Equipped Bunshin".
-
-### Known issue (tolerated)
-
-- A ~1-second ghost-clone flicker can appear during a Taijū cast (the vanilla crowd animation starts on its default count before the system's number lands). Cosmetic only; left as is by decision.
+- **Ghost clones**: the ~1-second ghost crowd during a Taijū cast (vanilla's decorative crowd) no longer appears on system casts.
+- **Modes wheel triggers**: LT/RT used to fire their normal actions (leap / guard) while switching rings with the modes wheel open — with the wheel open, the triggers now only switch rings.
 
 ## v2.1 — Port to game v0.703.0, new distribution (2026-12-31)
 
