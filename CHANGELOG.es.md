@@ -2,6 +2,10 @@
 
 > 🌐 [English](CHANGELOG.md) · **Español**
 
+## v2.2.1 — Hotfix: Auto run (2027-01-01)
+
+- **Auto run (mando)**: doble empujón del stick izquierdo hacia adelante para alternar la carrera ninja — sin mantener el stick pulsado como botón. Otros dos empujones la apagan. El modo queda armado al soltar el stick, el turbo a los 5 segundos funciona como antes, y el método de mantener el stick pulsado sigue funcionando en paralelo. Aviso en pantalla: «Auto run: ON/OFF».
+
 ## v2.2 — Port a la v0.707.0 del juego, la build de sistemas (2027-01-01)
 
 El fork entero, reconstruido sobre la **v0.707.0** del autor, más una segunda capa de sistemas que no existía en la v2.1. La distribución mantiene su forma: un único ZIP pequeño (~1,1 MB, 26 scripts) para el Integrated Mod Manager de Demon (build extendida para 0.707), soltado en `Mods/CorePatchPackages`, construido desde Ajustes → Mods → Core Script Patches y lanzado desde `CorePatches-v707`. Todo lo de la v2.1 se conserva (esquema de mando Striker, marionetas canon, clones casteadores de la línea anterior, creador, Relaciones, Frentes, la saga de guerra de Akatsuki).

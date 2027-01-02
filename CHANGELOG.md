@@ -2,6 +2,10 @@
 
 > 🌐 **English** · [Español](CHANGELOG.es.md)
 
+## v2.2.1 — Hotfix: Auto run (2027-01-01)
+
+- **Auto run (gamepad)**: double-push the left stick forward to toggle the ninja run on — no more holding the stick click. Double-push again to turn it off. The toggle stays armed when you release the stick, the 5-second turbo works as before, and the hold-the-click method still works alongside it. On-screen feedback: "Auto run: ON/OFF".
+
 ## v2.2 — Port to game v0.707.0, the systems build (2027-01-01)
 
 The whole fork, rebuilt on the author's **v0.707.0**, plus a second layer of systems that did not exist in v2.1. Distribution is unchanged in shape: one small ZIP (~1.1 MB, 26 scripts) for Demon's Integrated Mod Manager (extended build for 0.707), dropped in `Mods/CorePatchPackages`, built from Settings → Mods → Core Script Patches, launched from `CorePatches-v707`. Everything from v2.1 is carried over (Striker pad scheme, canon puppets, casting clones of the old line, creator, Relations, Fronts, the Akatsuki War saga).
